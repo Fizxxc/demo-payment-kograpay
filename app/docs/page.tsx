@@ -390,9 +390,20 @@ export default function DocsPage() {
 
               <CodeBlock>{`POST ${webhookUrl}
 
-Headers:
-Content-Type: application/json
-x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`}</CodeBlock>
+                Headers:
+                Content-Type: application/json
+                x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxx
+
+                Body:
+                {
+                  "qris_key": "qris_xxxxxxxxxxxxxxxx",
+                  "title": "DANA",
+                  "body": "Uang masuk Rp25.000 dari ANDI SAPUTRA berhasil diterima di DANA.",
+                  "app_name": "DANA",
+                  "package_name": "id.dana",
+                  "device_id": "Samsung A52",
+                  "received_at": "2026-04-29T10:30:00.000Z"
+              }`}</CodeBlock>
             </div>
 
             <div className="rounded-3xl border border-amber-200 bg-amber-50 p-6 text-amber-950">
@@ -539,21 +550,22 @@ x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`}</CodeBlock>
                 Endpoint
               </h3>
 
-              <CodeBlock>{`POST ${webhookUrl}
+                <CodeBlock>{`POST ${webhookUrl}
 
-Headers:
-Content-Type: application/json
-x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxx
+                Headers:
+                Content-Type: application/json
+                x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxx
 
-Body:
-{
-  "provider": "DANA",
-  "title": "DANA",
-  "message": "Uang masuk Rp25.000 dari ANDI berhasil diterima.",
-  "packageName": "id.dana",
-  "deviceName": "Samsung A52",
-  "receivedAt": "2026-04-28T13:30:00.000Z"
-}`}</CodeBlock>
+                Body:
+                {
+                  "qris_key": "qris_xxxxxxxxxxxxxxxx",
+                  "title": "DANA",
+                  "body": "Uang masuk Rp25.000 dari ANDI SAPUTRA berhasil diterima di DANA.",
+                  "app_name": "DANA",
+                  "package_name": "id.dana",
+                  "device_id": "Samsung A52",
+                  "received_at": "2026-04-29T10:30:00.000Z"
+                }`}</CodeBlock>
             </div>
 
             <div className="grid gap-5 md:grid-cols-3">
@@ -598,25 +610,22 @@ Body:
                 <li>Kirim test notification.</li>
               </ol>
 
-              <CodeBlock>{`URL:
-${webhookUrl}
+              <CodeBlock>{`POST ${webhookUrl}
 
-Method:
-POST
+                    Headers:
+                    Content-Type: application/json
+                    x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxx
 
-Headers:
-Content-Type: application/json
-x-kograpay-api-key: kgp_live_xxxxxxxxxxxxxxxxx
-
-Body Template:
-{
-  "provider": "{app_name}",
-  "title": "{notification_title}",
-  "message": "{notification_text}",
-  "packageName": "{package_name}",
-  "deviceName": "{device_name}",
-  "receivedAt": "{timestamp}"
-}`}</CodeBlock>
+                    Body:
+                    {
+                      "qris_key": "qris_xxxxxxxxxxxxxxxx",
+                      "title": "DANA",
+                      "body": "Uang masuk Rp25.000 dari ANDI SAPUTRA berhasil diterima di DANA.",
+                      "app_name": "DANA",
+                      "package_name": "id.dana",
+                      "device_id": "Samsung A52",
+                      "received_at": "2026-04-29T10:30:00.000Z"
+                    }`}</CodeBlock>
             </div>
           </section>
 

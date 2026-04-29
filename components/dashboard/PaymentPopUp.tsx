@@ -25,7 +25,9 @@ export function PaymentPopUp({ open, onClose, userId }: { open: boolean; onClose
             <div className="grid aspect-square place-items-center rounded-[2rem] bg-white p-4 text-black">
               {settings?.qris_image_url ? <img src={settings.qris_image_url} alt="QRIS" className="max-h-full max-w-full rounded-2xl object-contain" /> : <div className="text-center"><QrCode className="mx-auto h-24 w-24 opacity-30" /><p className="mt-4 text-sm font-bold">QRIS belum diupload</p></div>}
             </div>
-            <p className="mt-4 break-all rounded-2xl border border-white/10 bg-white/[0.03] p-3 font-mono text-xs text-white/50">{maskQrisPayload(settings?.qris_payload)}</p>
+            <p className="mt-4 break-all rounded-2xl border border-white/10 bg-white/[0.03] p-3 font-mono text-xs text-white/50">{settings?.qris_payload
+              ? maskQrisPayload(settings.qris_payload)
+              : 'QRIS belum disetel'}</p>
           </motion.div>
         </motion.div>
       )}

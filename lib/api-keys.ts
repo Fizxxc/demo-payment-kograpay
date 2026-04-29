@@ -1,22 +1,37 @@
+// lib/api-keys.ts
+
 import crypto from 'crypto';
 
-export function generateWebhookSecret() {
-  return `kgp_live_${crypto.randomBytes(32).toString('hex')}`;
+const API_KEY_PREFIX = 'kgp_live_';
+
+function getApiKeyPepper() {
+  return (
+    process.env.API_KEY_PEPPER ||
+    process.env.WEBHOOK_SHARED_SECRET ||
+    'kograpay-local-dev-pepper'
+  );
 }
 
-export function hashSecret(secret: string) {
-  return crypto.createHash('sha256').update(secret).digest('hex');
+export function generateApiKey() {
+  const random = crypto.randomBytes(32).toString('hex');
+  return `${API_KEY_PREFIX}${random}`;
 }
 
-export function getSecretHint(secret: string) {
-  return `${secret.slice(0, 12)}••••${secret.slice(-6)}`;
+export function hashApiKey(apiKey: string) {
+  return crypto
+    .createHmac('sha256', getApiKeyPepper())
+    .update(apiKey)
+    .digest('hex');
 }
 
-export function timingSafeEqualHash(inputSecret: string, storedHash?: string | null) {
-  if (!storedHash) return false;
-  const inputHash = hashSecret(inputSecret);
-  const left = Buffer.from(inputHash, 'hex');
-  const right = Buffer.from(storedHash, 'hex');
-  if (left.length !== right.length) return false;
-  return crypto.timingSafeEqual(left, right);
+export function isValidApiKeyFormat(apiKey: string) {
+  return apiKey.startsWith(API_KEY_PREFIX) && apiKey.length >= 40;
+}
+
+export function createApiKeyHint(apiKey: string) {
+  if (apiKey.length <= 16) {
+    return 'kgp_live_****';
+  }
+
+  return `${apiKey.slice(0, 12)}...${apiKey.slice(-6)}`;
 }
