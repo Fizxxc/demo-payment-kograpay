@@ -1,0 +1,4 @@
+-- Opsional: contoh data setelah user/profiles dibuat.
+-- Ganti UUID dengan id user Supabase Anda.
+-- insert into public.transactions(user_id, amount, sender_name, provider_name, status, raw_notification)
+-- values ('00000000-0000-0000-0000-000000000000', 25000, 'BUDI SANTOSO', 'DANA', 'success', '{"title":"DANA Masuk"}');
