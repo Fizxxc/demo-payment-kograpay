@@ -1,6 +1,10 @@
 # KOGRAPAY - Automated QRIS Bridge System
 
-KOGRAPAY adalah platform SaaS untuk menjembatani QRIS statis pribadi dengan otomatisasi ala payment gateway. Sistem menangkap notifikasi dari Android/iOS Notification Listener, mengirimkannya ke webhook KOGRAPAY, lalu dashboard memantau transaksi secara realtime.
+**Copyright © 2026 KOGRAPAY Project. All rights reserved.**
+
+KOGRAPAY adalah platform SaaS yang dikembangkan khusus untuk menjembatani QRIS statis pribadi dengan otomatisasi ala payment gateway profesional. Sistem menangkap notifikasi dari Android/iOS Notification Listener, mengirimkannya ke webhook KOGRAPAY, lalu dashboard memantau transaksi secara realtime dengan laporan mendetail.
+
+Proyek ini adalah hasil pengembangan oleh tim KOGRAPAY dan didistribusikan sebagai referensi open source untuk komunitas developer Indonesia yang ingin memahami implementasi payment gateway modern.
 
 ## Fitur utama
 
@@ -130,3 +134,44 @@ x-kograpay-api-key: kgp_live_xxxxxxxxx
 ```
 
 `WEBHOOK_SHARED_SECRET` masih didukung sebagai fallback development, tetapi production sebaiknya memakai API key per user.
+
+---
+
+## 📋 Lisensi & Persyaratan Penggunaan
+
+### Lisensi Khusus - KOGRAPAY Proprietary + Open Source Developer Reference
+
+Kode ini didistribusikan di bawah **KOGRAPAY Custom Developer License**. Anda bebas menggunakan, mempelajari, dan memodifikasi kode ini untuk **tujuan pembelajaran dan pengembangan pribadi**, namun dengan ketentuan berikut:
+
+### ✅ Yang Boleh Anda Lakukan
+
+- ✓ Mempelajari arsitektur dan implementasi kode
+- ✓ Memodifikasi untuk kebutuhan internal/pengembangan lokal
+- ✓ Menggunakan sebagai referensi untuk proyek pribadi
+- ✓ Berkontribusi perbaikan bug (fork + pull request)
+
+### ❌ Yang Tidak Boleh Anda Lakukan
+
+- ✗ Mendistribusikan ulang kode tanpa izin tertulis dari admin
+- ✗ Mengkomersialkan atau menjual layanan berdasarkan kode ini tanpa izin
+- ✗ Menghapus atau mengubah header copyright
+- ✗ Menggunakan brand/logo KOGRAPAY tanpa izin
+- ✗ Mengklaim sebagai karya Anda sendiri
+
+### 🔐 Untuk Penggunaan Komersial atau Distribusi
+
+Jika Anda ingin:
+- Menggunakan kode ini untuk proyek komersial
+- Mendistribusikan ke lingkungan production
+- Memodifikasi untuk keperluan bisnis
+- Membuat derivasi produk
+
+**Anda WAJIB meminta izin kepada admin KOGRAPAY terlebih dahulu:**
+
+📱 **WhatsApp**: [+62 889 9111 4939](https://wa.me/6288991114939)  
+💬 **Telegram**: [@FizzxDevvl](https://t.me/FizzxDevvl)  
+📧 **Email**: [fizzx404@gmail.com](mailto:fizzx404@gmail.com)
+
+Lampirkan deskripsi singkat tentang penggunaan Anda dan pihak admin akan memberikan keputusan dalam waktu 1-3 hari kerja.
+
+### 📄 Lihat [LICENSE.md](./LICENSE.md) untuk detail lengkap

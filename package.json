@@ -3,6 +3,20 @@
   "version": "1.0.0",
   "private": true,
   "description": "KOGRAPAY - Automated QRIS Bridge System with admin, settings, package billing flow, PWA and Supabase Realtime.",
+  "license": "KOGRAPAY-Custom-Developer-License",
+  "author": {
+    "name": "KOGRAPAY Team",
+    "email": "fizzx404@gmail.com",
+    "url": "https://justkograph.vercel.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fizxxc/demo-payment-kograpay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Fizxxc/demo-payment-kograpay.git/issues",
+    "email": "fizzx404@gmail.com"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
